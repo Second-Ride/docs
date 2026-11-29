@@ -24,13 +24,34 @@ Nachfolgend alle Leuchtzeichen, welche die LED im Armaturentaster anzeigen kann:
 | LED dauerhaft an | Aktiver Fahrbetrieb ohne Fehler. |
 | LED blinkt: 2 s lange an, dann 0,2 s aus, wieder 2 s lange an | Aktiver Fahrbetrieb mit gedrosselter Leistung. |
 | Doppelblinken, kurze Pause, Doppelblinken | Konfigurationsmodus. |
+| LED blinkt schnell, etwa viermal pro Sekunde | Das Antriebsmodul überträgt nach einem Firmware-Update neue Einstellungen an die Motorsteuerung. Nicht ausschalten und kein Gas geben, siehe [Firmware Update](../02-firmware-update/index.md#4-nach-dem-update-des-antriebsmoduls). |
 | Nach Drücken des Tasters blinkt die LED drei Mal kurz und ist dann aus | Batterie leer. Bitte aufladen. |
+| Nach 4x Tippen des Tasters blinkt die LED 1x | Komfortmodus aktiv (60 % Beschleunigung), siehe [Komfort- & Sportmodus](#komfort-sportmodus). |
+| Nach 4x Tippen des Tasters blinkt die LED 2x | Sportmodus aktiv (volle Beschleunigung), siehe [Komfort- & Sportmodus](#komfort-sportmodus). |
 
 ---
 
 ## Beschleunigen
 
 Im Unterschied zum Fahren mit Verbrennungsmotor, muss keine Kupplung betätigt, nicht geschaltet und kein Kickstarter bedient werden. Beschleunigt wird wie beim originalen Fahrzeug durch das Drehen des Gasdrehgriffs. Beachte, dass der Elektromotor schneller beschleunigt und kleinere Bewegungen am Gasdrehgriff notwendig sind.
+
+---
+
+## Komfort- & Sportmodus
+
+> [!note] Ab Antriebsmodul Firmware V1.2
+> Neue Antriebsmodule werden ab Werk mit der Firmware V1.2 ausgeliefert. Ein Update ist dafür nicht nötig. Hast du ein älteres Antriebsmodul, bekommst du die Funktion über ein [Firmware Update](../02-firmware-update/index.md).
+
+Ab der Antriebsmodul Firmware V1.2 wird der Antrieb mit der Anfahrbeschleunigung des Komfortmodus ausgeliefert. In diesem Modus ist der Antrieb auf 60 % seiner maximalen Beschleunigungsfähigkeit gedrosselt, damit du dich an die Beschleunigung des Elektroantriebs gewöhnen kannst.
+
+Keine Sorge, im Sportmodus kannst du die volle Beschleunigung erleben. Wenn einmal in den jeweiligen Modus gewechselt wurde, speichert das System die Einstellung dauerhaft, auch über das Aus- und Einschalten hinweg.
+
+Um den Modus zu wechseln, tippe 4 Mal hintereinander den Taster der Lenkerarmatur. Wenn der Moduswechsel erfolgreich war, wird das mit einem Tasterblinken bestätigt:
+
+| LED blinkt | Aktiver Modus |
+|---|---|
+| 1x | Komfortmodus (60 % Beschleunigung) |
+| 2x | Sportmodus (volle Beschleunigung) |
 
 ---
 
@@ -62,7 +83,7 @@ Wenn die Ladestandsanzeige bei 0% ist, ist der Fahrbetrieb zwar nicht mehr mögl
 
 ## Ladestandsanzeigen
 
-Der Umbausatz verfügt über zwei Ladestandsanzeigen: eine an den Armaturen und eine am Akku. Die Ladestandsanzeige an den Armaturen ist immer aktiv, wenn das Zündschloss betätigt und der Akku angesteckt ist. Die Ladestandsanzeige des Akkus hingegen muss mittels Berührung der linken oberen Ecke der Akkuanzeigenoberfläche angeschaltet werden und schaltet dann nach wenigen Sekunden selbst wieder aus.
+Der Umbausatz verfügt über zwei Ladestandsanzeigen: eine an den Armaturen und eine am Akku. Die Ladestandsanzeige an den Armaturen ist immer aktiv, wenn das Zündschloss betätigt und der Akku angesteckt ist. Die Ladestandsanzeige des Akkus hingegen muss mittels Berührung der linken oberen Ecke der Akkuanzeigenoberfläche angeschaltet werden und schaltet dann nach wenigen Sekunden selbst wieder aus. Einzige Ausnahme: Direkt nach einem Firmware-Update des Antriebsmoduls kann die Anzeige an den Armaturen etwa eine halbe Minute lang einen Fortschritt statt des Akkustands zeigen, siehe [Firmware Update](../02-firmware-update/index.md#4-nach-dem-update-des-antriebsmoduls).
 
 ---
 
