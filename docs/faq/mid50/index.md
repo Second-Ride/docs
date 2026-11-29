@@ -63,7 +63,7 @@ In dem MID50 Akku sind Lithium Ionen 21700er Rundzellen mit NMC-Kathoden verbaut
 Im Lieferumfang des Second Ride Umbausatzes ist ein Teilegutachten enthalten. Nach erfolgreichem Umbau gehst du zu deinem örtlichen technischen Dienst oder deiner technischen Prüfstelle (TÜV, Dekra, etc.), welche dein Fahrzeug auf allgemeine Fahrtüchtigkeit hin überprüft (beispielsweise: Ist der Umbausatz fachgerecht verbaut, wie ist der allgemeine Fahrzeugzustand?, ...). Der Umbausatz selbst wird technisch nicht getestet - die für eine Zulassung entscheidenden Tests absolvieren wir und werden in dem Mustergutachten offiziell bestätigt. Nach erfolgter Abnahme steht noch ein formaler Vorgang an: der Gang zur örtlichen Zulassungsstelle, zur Aktualisierung der Betriebserlaubnis.
 
 ## Gibt es eine Garantie?
-Für die Gewährleistung gelten die in Deutschland üblichen gesetzlichen Bestimmungen. Second Ride bietet zusätzlich eine Garantie für die Umbausätze von 2 Jahren.
+Für die Gewährleistung gelten die in Deutschland üblichen gesetzlichen Bestimmungen. Second Ride bietet zusätzlich eine Garantie von 2 Jahren (24 Monaten) ab Lieferung auf Umbausätze und ihre Komponenten. Für den Akku gilt sie 24 Monate oder 500 Ladezyklen, je nachdem, was zuerst eintritt. Details stehen in den [AGB, Ziffer 12](https://second-ride.de/de/agb).
 
 ## Wird es weiterhin SR24 Umbaukits geben?
 Nein, MID50 hat SR24 komplett ersetzt. Wenn du noch ein altes Kit haben willst, frag gerne in der Community nach: [Gehe zu Discord](https://second-ride.de/community-gast)
