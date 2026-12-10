@@ -14,3 +14,17 @@ Um das VESC Tool mit dem Steuergerät zu verbinden, muss das Endgerät zunächst
 - **Passwort:** `vescSRwifi`
 
 Anschließend kann im VESC Tool eine Verbindung über WLAN hergestellt werden.
+
+### CAN-IDs im Auslieferungszustand
+
+Die Steuergeräte im Antriebsmodul sprechen sich gegenseitig über feste CAN-IDs an. Diese Werte dürfen nicht geändert werden, sonst erreicht Malcolm das Motorsteuergerät nicht mehr und das Fahrzeug ist nicht mehr sicher nutzbar.
+
+| Gerät | CAN-ID (VESC ID) |
+|---|---|
+| VESC Motorsteuergerät | 15 |
+| VESC Express (WLAN/Bluetooth) | 2 |
+| Malcolm | 7 |
+
+Die CAN-Baudrate ist 500 kBit/s.
+
+Wurde die ID des Motorsteuergeräts verstellt, lässt sie sich im VESC Tool unter **App Settings → General → VESC ID** wieder auf 15 setzen (danach **Write App Configuration**). Das Motorsteuergerät bleibt dafür über die WLAN-Verbindung erreichbar: Der CAN-Scan im VESC Tool findet es auch unter der geänderten ID.
